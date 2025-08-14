@@ -1,0 +1,14 @@
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.AssemblyInfoInputs.cache
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.AssemblyInfo.cs
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.csproj.CoreCompileInputs.cache
+/Users/mac/Desktop/projects/real/dotnet/myconsole/bin/Debug/net8.0/myconsole
+/Users/mac/Desktop/projects/real/dotnet/myconsole/bin/Debug/net8.0/myconsole.deps.json
+/Users/mac/Desktop/projects/real/dotnet/myconsole/bin/Debug/net8.0/myconsole.runtimeconfig.json
+/Users/mac/Desktop/projects/real/dotnet/myconsole/bin/Debug/net8.0/myconsole.dll
+/Users/mac/Desktop/projects/real/dotnet/myconsole/bin/Debug/net8.0/myconsole.pdb
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.dll
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/refint/myconsole.dll
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.pdb
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/myconsole.genruntimeconfig.cache
+/Users/mac/Desktop/projects/real/dotnet/myconsole/obj/Debug/net8.0/ref/myconsole.dll
